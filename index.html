@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akshay Kumar | Premium Video Editor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="custom-cursor"></div>
+    <div class="custom-cursor-glow"></div>
+
+    <nav class="navbar" data-aos="fade-down" data-aos-duration="1000">
+        <div class="logo">Akshay<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#showreel">Showreel</a></li>
+            <li><a href="#portfolio">Work</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="showreel" class="hero">
+        <div class="video-container">
+            <video id="hero-video" autoplay loop muted playsinline>
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+            </video>
+            <div class="video-overlay"></div>
+            
+            <button id="mute-toggle" class="mute-btn">
+                <i class="fa-solid fa-volume-xmark"></i> Sound Off
+            </button>
+        </div>
+        <div class="hero-content" data-aos="zoom-in" data-aos-duration="1200">
+            <h1>Crafting <span>Visual</span> Stories.</h1>
+            <p>High-End Video Editing, Color Grading & Motion Design.</p>
+            <a href="#portfolio" class="btn">Explore Work</a>
+        </div>
+    </section>
+
+    <section class="toolchain">
+        <div class="container" data-aos="fade-up">
+            <div class="tools">
+                <span><i class="fa-solid fa-film"></i> Premiere Pro</span>
+                <span><i class="fa-solid fa-wand-magic-sparkles"></i> After Effects</span>
+                <span><i class="fa-solid fa-palette"></i> DaVinci Resolve</span>
+                <span><i class="fa-solid fa-music"></i> Audition</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio container">
+        <h2 class="section-title" data-aos="fade-up">Selected Projects</h2>
+        <div class="filters" data-aos="fade-up" data-aos-delay="100">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="ads">Commercial</button>
+            <button class="filter-btn" data-filter="youtube">YouTube</button>
+            <button class="filter-btn" data-filter="shorts">Narrative</button>
+        </div>
+        <div class="gallery-grid" data-aos="fade-up" data-aos-delay="200">
+            
+            <div class="gallery-item ads">
+                <div class="vid-container">
+                    <img src="elements/promo_thumbnail.jpg" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 10; cursor: pointer;" onclick="this.style.display='none';" alt="Promotional Video Thumbnail">
+                    <iframe src="https://drive.google.com/file/d/1rh3svw4F8iCYWjO6HHOAFxFTnbJ7VjAB/preview" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                </div>
+                <h3>Promotional Video</h3>
+                <p>Commercial Ads</p>
+            </div>
+            
+            <div class="gallery-item youtube">
+                <div class="vid-container">
+                    <img src="elements/youtube_showcase_thumbnail.jpg" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 10; cursor: pointer;" onclick="this.style.display='none';" alt="YouTube Showcase Thumbnail">
+                    <iframe src="https://drive.google.com/file/d/1oKvBJwJTSoY1PQdBnocjRree55mkV2P-/preview" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                </div>
+                <h3>YouTube Edit Showcase</h3>
+                <p>YouTube Content</p>
+            </div>
+            
+            <div class="gallery-item shorts">
+                <div class="vid-container">
+                    <img src="elements/export_import_thumbnail.jpg" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 10; cursor: pointer;" onclick="this.style.display='none';" alt="Export Import Thumbnail">
+                    <iframe src="https://drive.google.com/file/d/1rUb9JgXoN5wxtl7TH3vxGNNtRw5wP-VC/preview" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                </div>
+                <h3>Export Import Video</h3>
+                <p>Narrative Shorts</p>
+            </div>
+            
+            <div class="gallery-item youtube">
+                <div class="vid-container">
+                    <img src="elements/political_thumbnail.jpg" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 10; cursor: pointer;" onclick="this.style.display='none';" alt="Political Video Thumbnail">
+                    <iframe src="https://drive.google.com/file/d/1N8Keqt09iaPoeMxnzKRELrw3DigQnr0Q/preview" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                </div>
+                <h3>Political Video</h3>
+                <p>YouTube Content</p>
+            </div>
+            
+            <div class="gallery-item youtube">
+                <div class="vid-container">
+                    <img src="elements/youtube_edit_thumbnail.jpg" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 10; cursor: pointer;" onclick="this.style.display='none';" alt="YouTube Thumbnail">
+                    <iframe src="https://drive.google.com/file/d/1bQYRMomw9bM5gNGC37NjKhZMTswnp4tJ/preview" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+                </div>
+                <h3>YouTube Edit</h3>
+                <p>YouTube Content</p>
+            </div>
+            
+        </div>
+    </section>
+
+    <section class="before-after container" data-aos="zoom-in" data-aos-duration="1000">
+        <h2 class="section-title">The Power of Color</h2>
+        <div class="slider-container">
+            <div class="slider-item after-image">
+                <video src="elements/ready color grade.mp4" autoplay loop muted playsinline></video>
+                <span>Final Grade</span>
+            </div>
+            <div class="slider-item before-image" id="before-img">
+                <video src="elements/16270533-uhd_3840_2160_60fps.mp4" autoplay loop muted playsinline></video>
+                <span>Raw LOG</span>
+            </div>
+            <div class="slider-divider" id="slider-divider"></div>
+            <input type="range" min="0" max="100" value="50" class="ba-slider" id="ba-slider">
+            <div class="slider-button" id="slider-button"><i class="fa-solid fa-arrows-left-right"></i></div>
+        </div>
+    </section>
+
+    <section id="services" class="services-workflow">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Production Value</h2>
+            
+            <div class="services-grid">
+                <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+                    <h3><i class="fa-solid fa-scissors"></i> Standard Cut</h3>
+                    <ul class="check-list">
+                        <li><i class="fa-solid fa-check"></i> Dynamic Pacing</li>
+                        <li><i class="fa-solid fa-check"></i> Basic Sound EQ</li>
+                        <li><i class="fa-solid fa-check"></i> Rec.709 Correction</li>
+                        <li><i class="fa-solid fa-check"></i> 2 Revisions</li>
+                    </ul>
+                </div>
+                <div class="service-card featured" data-aos="fade-up" data-aos-delay="100">
+                    <h3><i class="fa-solid fa-crown"></i> Cinematic Finish</h3>
+                    <ul class="check-list">
+                        <li><i class="fa-solid fa-check"></i> Advanced Motion Graphics</li>
+                        <li><i class="fa-solid fa-check"></i> Film-Look Color Grading</li>
+                        <li><i class="fa-solid fa-check"></i> Immersive Sound Design</li>
+                        <li><i class="fa-solid fa-check"></i> Unlimited Revisions</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline" data-aos="fade-up" data-aos-delay="200">
+                <div class="timeline-step">
+                    <div class="step-icon"><i class="fa-solid fa-hard-drive"></i></div>
+                    <h4>Ingest</h4>
+                    <p>Proxy generation.</p>
+                </div>
+                <div class="timeline-step">
+                    <div class="step-icon"><i class="fa-solid fa-layer-group"></i></div>
+                    <h4>Assembly</h4>
+                    <p>Narrative structure.</p>
+                </div>
+                <div class="timeline-step">
+                    <div class="step-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+                    <h4>Polish</h4>
+                    <p>Color & Sound.</p>
+                </div>
+                <div class="timeline-step">
+                    <div class="step-icon"><i class="fa-solid fa-rocket"></i></div>
+                    <h4>Delivery</h4>
+                    <p>4K Master Export.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="container" data-aos="fade-up" data-aos-duration="1000">
+        <div class="about-grid">
+            <div class="about-image">
+                <div class="about-image-overlay"></div>
+                <img src="elements/profile.png" alt="Akshay Kumar">
+                <div class="about-image-text">
+                    <h3>Akshay Kumar</h3>
+                    <p>Lead Video Editor</p>
+                </div>
+            </div>
+            <div class="about-content">
+                <h2 class="section-title text-left" style="text-align: left; margin-bottom: 1.5rem;">Behind the Edit.</h2>
+                <p>I'm a passionate visual storyteller specializing in high-end video editing and cinematic color grading. With a keen eye for pacing and a deep understanding of narrative structure, I transform raw footage into compelling visual experiences.</p>
+                <p>Whether it's a dynamic YouTube edit, a visually striking commercial, or a polished narrative short, my goal is always to elevate the production value and keep the audience engaged from the first frame to the last.</p>
+                <a href="#contact" class="btn" style="margin-top: 1.5rem;">Let's Work Together</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="social-proof container">
+        <h2 class="section-title" data-aos="fade-up">Client Impact</h2>
+        <div class="metrics-grid" data-aos="fade-up">
+            <div class="metric-card"><h3>15M+</h3><p>Views Driven</p></div>
+            <div class="metric-card"><h3>45%</h3><p>Retention Lift</p></div>
+            <div class="metric-card"><h3>99%</h3><p>Satisfaction</p></div>
+        </div>
+    </section>
+
+    <section id="contact" class="container" style="padding-bottom: 8rem;">
+        <div class="onboarding-grid">
+            <div class="faq-calendar-area" data-aos="fade-right">
+                <h2 class="section-title text-left">Questions?</h2>
+                <div class="faq-accordion">
+                    <div class="faq-item active">
+                        <div class="faq-q">File Transfer? <i class="fa-solid fa-chevron-down"></i></div>
+                        <div class="faq-a" style="display: block;">Frame.io or Dropbox dedicated secure links.</div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-q">Turnaround time? <i class="fa-solid fa-chevron-down"></i></div>
+                        <div class="faq-a">3-5 days for standard YouTube edits. 1-2 weeks for heavy cinematic pieces.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="intake-form-area" data-aos="fade-left">
+                <h2 class="section-title text-left">Initiate Project</h2>
+                <form id="intake-form" class="custom-form">
+                    <div class="form-row">
+                        <input type="text" id="form-name" placeholder="Name" required>
+                        <input type="email" id="form-email" placeholder="Email" required>
+                    </div>
+                    
+                    <select id="form-type" required>
+                        <option value="" disabled selected>Select Scope</option>
+                        <option>Commercial</option>
+                        <option>YouTube</option>
+                        <option>Narrative</option>
+                    </select>
+
+                    <div class="form-row">
+                        <input type="text" id="form-size" placeholder="Footage Size (GB)" required>
+                        <input type="text" id="form-deadline" placeholder="Deadline" onfocus="(this.type='date')" onblur="(this.type='text')" required>
+                    </div>
+
+                    <div class="budget-wrapper">
+                        <span>₹</span>
+                        <input type="number" id="form-budget" name="budget" placeholder="Expected Budget" required>
+                    </div>
+
+                    <textarea id="form-desc" placeholder="Vision & References..." rows="4" required></textarea>
+                    
+                    <button type="submit" class="btn btn-full">Submit Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-center">
+            <div class="footer-logo">Akshay<span>.</span></div>
+            <p style="color: var(--text-muted);">Cinematic Editor & Colorist</p>
+            <div class="social-links">
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+            </div>
+            <p style="font-size: 0.8rem; color: #555;">&copy; 2026 Akshay Kumar. Powered by MongoDB.</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
