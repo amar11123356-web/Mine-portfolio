@@ -1,0 +1,9 @@
+# robots.txt for Akshay Kumar Video Editor Portfolio
+User-agent: *
+Allow: /
+
+# Disallow non-public directories
+Disallow: /backend/
+
+# Host & Sitemap (Replace with custom domain if assigned in Vercel)
+Sitemap: https://mine-portfolio.vercel.app/sitemap.xml
